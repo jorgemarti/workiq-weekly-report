@@ -1,0 +1,22 @@
+# Personal configuration and generated reports (contain business data)
+.env
+reports/
+workstreams.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Windows download markers
+*:Zone.Identifier
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Claude
+.claude/
+CLAUDE.md
+Claude.md

@@ -1,0 +1,6 @@
+# Copy to workstreams.txt and list your usual workstreams, one per line.
+# The grouping step reuses these names so reports stay comparable week to week.
+# Lines starting with # are ignored. Example:
+Customer onboarding
+Platform security hardening
+Internal tooling

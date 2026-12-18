@@ -1,0 +1,2 @@
+# No third-party Python packages are needed: only the Python 3.12+ standard library.
+# External runtime dependency (not pip): Node.js 18+ to run the Microsoft Work IQ CLI (@microsoft/workiq) via npx.
